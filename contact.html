@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Al-Khidmat Real Estate Agency - Get in touch for property inquiries, consultations, and expert real estate guidance.">
+  <meta name="keywords" content="contact, real estate agency, property consultation, Karachi">
+  <meta name="author" content="Al-Khidmat Real Estate Agency">
+  
+  <title>Contact Us - Al-Khidmat Real Estate Agency</title>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="assets/images/logo/logo.jpeg" alt="Al-Khidmat Real Estate Agency Logo" class="navbar-logo">
+      </a>
+      
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="navbar-link">Home</a></li>
+        <li><a href="about.html" class="navbar-link">About Us</a></li>
+        <li><a href="contact.html" class="navbar-link active">Contact</a></li>
+      </ul>
+      
+      <button class="navbar-toggle" aria-label="Toggle navigation menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul class="mobile-menu-list">
+      <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+      <li><a href="about.html" class="mobile-menu-link">About Us</a></li>
+      <li><a href="contact.html" class="mobile-menu-link active">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="reveal">Get in Touch</h1>
+      <p class="reveal">
+        We're here to help you with all your real estate needs. Reach out to us and let's start the conversation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="contact-wrapper">
+        
+        <!-- Contact Information -->
+        <div class="contact-info reveal-left">
+          <h3>Contact Information</h3>
+          
+          <div class="contact-item">
+            <i data-lucide="mail" class="contact-icon"></i>
+            <div class="contact-item-content">
+              <h4>Email</h4>
+              <p><a href="mailto:alkhidmatstate@gmail.com" style="color: #c9a961;">alkhidmatstate@gmail.com</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i data-lucide="phone" class="contact-icon"></i>
+            <div class="contact-item-content">
+              <h4>Phone / WhatsApp</h4>
+              <p><a href="tel:03102158718" style="color: #c9a961;">0310-2158718</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i data-lucide="map-pin" class="contact-icon"></i>
+            <div class="contact-item-content">
+              <h4>Service Areas</h4>
+              <p>Sector 8, 9, 12, 14, 17, 19, 21, 24<br>Gulshan Mazoor, Baldia Town<br>Karachi, Pakistan</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i data-lucide="clock" class="contact-icon"></i>
+            <div class="contact-item-content">
+              <h4>Business Hours</h4>
+              <p>Monday - Saturday: 9:00 AM - 8:00 PM<br>Sunday: By Appointment</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form reveal-right">
+          <h3 style="margin-bottom: 1.5rem; font-size: 1.75rem;">Send Us a Message</h3>
+          <p style="color: #6b6b6b; margin-bottom: 2rem;">
+            Fill out the form below and we'll get back to you as soon as possible.
+          </p>
+          
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name *</label>
+              <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                class="form-input" 
+                required
+                placeholder="Enter your full name"
+              >
+              <span class="form-error">Please enter your name</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address *</label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                class="form-input" 
+                required
+                placeholder="your.email@example.com"
+              >
+              <span class="form-error">Please enter a valid email address</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                name="phone" 
+                class="form-input" 
+                placeholder="0300-1234567 (optional)"
+              >
+              <span class="form-error">Please enter a valid phone number</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message *</label>
+              <textarea 
+                id="message" 
+                name="message" 
+                class="form-textarea" 
+                required
+                minlength="10"
+                placeholder="Tell us about your property requirements or any questions you have..."
+              ></textarea>
+              <span class="form-error">Please enter your message (minimum 10 characters)</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            
+            <div class="form-message"></div>
+            
+            <p style="font-size: 0.875rem; color: #6b6b6b; margin-top: 1rem; line-height: 1.6;">
+              <strong>Note:</strong> This form validates your input but does not automatically send emails. 
+              After submitting, please contact us directly via email at 
+              <a href="mailto:alkhidmatstate@gmail.com" style="color: #c9a961;">alkhidmatstate@gmail.com</a> 
+              or WhatsApp at <a href="https://wa.me/923102158718" style="color: #c9a961;">0310-2158718</a> 
+              to ensure we receive your message.
+            </p>
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Map or Additional Info Section (Optional) -->
+  <section class="section bg-neutral">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title reveal">Why Choose Us?</h2>
+        <p class="section-subtitle reveal" style="margin-left: auto; margin-right: auto;">
+          Experience the Al-Khidmat difference
+        </p>
+      </div>
+      
+      <div class="about-values">
+        <div class="value-card reveal">
+          <div style="color: #c9a961; margin-bottom: 1rem;">
+            <i data-lucide="shield-check" style="width: 40px; height: 40px;"></i>
+          </div>
+          <h3>Trusted Service</h3>
+          <p>
+            We've built our reputation on trust, transparency, and delivering results 
+            that exceed our clients' expectations.
+          </p>
+        </div>
+        
+        <div class="value-card reveal">
+          <div style="color: #c9a961; margin-bottom: 1rem;">
+            <i data-lucide="users" style="width: 40px; height: 40px;"></i>
+          </div>
+          <h3>Expert Guidance</h3>
+          <p>
+            Our experienced team provides professional advice and market insights 
+            to help you make informed decisions.
+          </p>
+        </div>
+        
+        <div class="value-card reveal">
+          <div style="color: #c9a961; margin-bottom: 1rem;">
+            <i data-lucide="clock" style="width: 40px; height: 40px;"></i>
+          </div>
+          <h3>Quick Response</h3>
+          <p>
+            We value your time. Expect prompt responses to your inquiries and 
+            efficient handling of all property matters.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Prefer to Talk Directly?</h2>
+      <p class="reveal">
+        Connect with us on WhatsApp for instant responses to your property queries.
+      </p>
+      <a href="https://wa.me/923102158718" class="btn btn-primary btn-large reveal" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="message-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <img src="assets/images/logo/logo.jpeg" alt="Al-Khidmat Real Estate Agency" class="footer-logo">
+          <p>
+            Your trusted partner for buying and selling houses, plots, shops, and commercial properties 
+            across prime locations in Karachi.
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">Residential Properties</a></li>
+            <li><a href="#" class="footer-link">Commercial Properties</a></li>
+            <li><a href="#" class="footer-link">Plots & Land</a></li>
+            <li><a href="#" class="footer-link">Property Consultation</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i data-lucide="mail"></i>
+            <span>alkhidmatstate@gmail.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <i data-lucide="phone"></i>
+            <span>0310-2158718</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Al-Khidmat Real Estate Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/923102158718" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 0C7.164 0 0 7.164 0 16c0 2.829.737 5.484 2.03 7.792L0 32l8.428-2.011A15.922 15.922 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm9.149 22.633c-.376.936-1.869 1.717-2.713 1.825-.748.096-1.68.174-4.868-1.045-4.077-1.56-6.709-5.715-6.912-5.978-.192-.262-1.605-2.137-1.605-4.077 0-1.941 1.016-2.901 1.379-3.296.363-.395.792-.494 1.056-.494.264 0 .528.005.76.014.244.01.57-.093.891.68.321.772 1.097 2.671 1.192 2.866.095.195.159.423.032.684-.127.262-.19.423-.379.65-.19.226-.398.504-.569.677-.189.195-.386.405-.166.794.221.389 1.128 1.894 2.47 3.071 1.72 1.509 3.123 1.98 3.566 2.202.444.221.702.185.959-.112.258-.297 1.097-1.28 1.391-1.721.295-.442.59-.368.995-.221.405.147 2.567 1.212 3.006 1.433.44.221.733.332.839.517.106.185.106 1.075-.27 2.011z"/>
+    </svg>
+  </a>
+
+  <!-- Data Files -->
+  <script src="data/properties.js"></script>
+  <script src="data/areas.js"></script>
+  <script src="data/partners.js"></script>
+  
+  <!-- JavaScript Files -->
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/interactions.js"></script>
+  
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
